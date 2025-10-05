@@ -1,0 +1,14 @@
+.env
+.venv
+test_main.http
+__pycache__/
+*.pyc
+instance/
+.idea
+.xml
+*.vscode
+.DS_Store
+
+/frontend/node_modules
+/frontend/.next
+/frontend/build
